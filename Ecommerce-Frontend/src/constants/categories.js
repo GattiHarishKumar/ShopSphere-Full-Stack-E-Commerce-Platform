@@ -1,0 +1,15 @@
+export const DEFAULT_CATEGORIES = [
+  "Smartphones",
+  "Tablets",
+  "Laptops",
+  "Monitors",
+  "Televisions",
+  "Headphones",
+  "Speakers",
+  "Cameras",
+  "Kitchen Appliances",
+  "Laundry Appliances",
+  "Climate Appliances",
+  "Personal Care",
+  "Networking & Smart Home",
+];

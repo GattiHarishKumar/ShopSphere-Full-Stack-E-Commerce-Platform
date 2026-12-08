@@ -1,180 +1,99 @@
-import React, { useContext, useEffect, useState } from "react";
+import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
-import axios from "axios";
+import axios from "../axios";
 import AppContext from "../Context/Context";
-import unplugged from "../assets/unplugged.png"
+import placeholderImage from "../assets/product-placeholder.svg";
 
 const Home = ({ selectedCategory }) => {
-  const { data, isError, addToCart, refreshData } = useContext(AppContext);
-  const [products, setProducts] = useState([]);
-  const [isDataFetched, setIsDataFetched] = useState(false);
-
-  useEffect(() => {
-    if (!isDataFetched) {
-      refreshData();
-      setIsDataFetched(true);
-    }
-  }, [refreshData, isDataFetched]);
-
-  useEffect(() => {
-    if (data && data.length > 0) {
-      const fetchImagesAndUpdateProducts = async () => {
-        const updatedProducts = await Promise.all(
-          data.map(async (product) => {
-            try {
-              const response = await axios.get(
-                `http://localhost:8080/api/product/${product.id}/image`,
-                { responseType: "blob" }
-              );
-              const imageUrl = URL.createObjectURL(response.data);
-              return { ...product, imageUrl };
-            } catch (error) {
-              console.error(
-                "Error fetching image for product ID:",
-                product.id,
-                error
-              );
-              return { ...product, imageUrl: "placeholder-image-url" };
-            }
-          })
-        );
-        setProducts(updatedProducts);
-      };
-
-      fetchImagesAndUpdateProducts();
-    }
-  }, [data]);
+  const { data, isError, isLoading, addToCart, refreshData } = useContext(AppContext);
+  const [cartMessage, setCartMessage] = useState("");
 
   const filteredProducts = selectedCategory
-    ? products.filter((product) => product.category === selectedCategory)
-    : products;
+    ? data.filter((product) => product.category === selectedCategory)
+    : data;
 
   if (isError) {
     return (
-      <h2 className="text-center" style={{ padding: "18rem" }}>
-      <img src={unplugged} alt="Error" style={{ width: '100px', height: '100px' }}/>
-      </h2>
+      <main className="page-content status-panel" role="alert">
+        <p>Products could not be loaded. Check the connection and try again.</p>
+        <button className="btn btn-primary" onClick={() => void refreshData()}>
+          Retry
+        </button>
+      </main>
     );
   }
+
+  if (isLoading && data.length === 0) {
+    return <main className="page-content status-panel" role="status">Loading products…</main>;
+  }
+
   return (
-    <>
-      <div
-        className="grid"
-        style={{
-          marginTop: "64px",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
-          gap: "20px",
-          padding: "20px",
-        }}
-      >
-        {filteredProducts.length === 0 ? (
-          <h2
-            className="text-center"
-            style={{
-              display: "flex",
-              justifyContent: "center",
-              alignItems: "center",
-            }}
-          >
-            No Products Available
-          </h2>
-        ) : (
-          filteredProducts.map((product) => {
-            const { id, brand, name, price, productAvailable, imageUrl } =
-              product;
-            const cardStyle = {
-              width: "18rem",
-              height: "12rem",
-              boxShadow: "rgba(0, 0, 0, 0.24) 0px 2px 3px",
-              backgroundColor: productAvailable ? "#fff" : "#ccc",
-            };
-            return (
-              <div
-                className="card mb-3"
-                style={{
-                  width: "250px",
-                  height: "360px",
-                  boxShadow: "0 4px 8px rgba(0,0,0,0.1)",
-                  borderRadius: "10px",
-                  overflow: "hidden", 
-                  backgroundColor: productAvailable ? "#fff" : "#ccc",
-                  display: "flex",
-                  flexDirection: "column",
-                  justifyContent:'flex-start',
-                  alignItems:'stretch'
+    <main className="page-content">
+      {cartMessage && (
+        <p className="sr-status" role="status" aria-live="polite">
+          {cartMessage}
+        </p>
+      )}
+      {data.length === 0 ? (
+        <p className="status-panel" role="status">No products available.</p>
+      ) : filteredProducts.length === 0 ? (
+        <p className="status-panel" role="status">
+          No products are currently listed in this category.
+        </p>
+      ) : (
+        <section className="product-grid" aria-label="Products">
+          {filteredProducts.map((product) => (
+            <article className="product-card" key={product.id}>
+              <Link className="product-card-link" to={`/product/${product.id}`}>
+                <img
+                  className="product-card-image"
+                  src={
+                    product.imageName
+                      ? `${axios.defaults.baseURL}/product/${product.id}/image`
+                      : placeholderImage
+                  }
+                  alt={product.name}
+                  loading="lazy"
+                  onError={(event) => {
+                    event.currentTarget.onerror = null;
+                    event.currentTarget.src = placeholderImage;
+                  }}
+                />
+                <div className="product-card-content">
+                  <h2>{product.name}</h2>
+                  <p className="product-brand">{product.brand}</p>
+                  {product.model && <p className="product-model">Model: {product.model}</p>}
+                  <p className="product-price">
+                    {new Intl.NumberFormat(undefined, {
+                      style: "currency",
+                      currency: "INR",
+                      maximumFractionDigits: 0,
+                    }).format(product.price)}
+                  </p>
+                </div>
+              </Link>
+              <button
+                className="btn btn-primary add-to-cart-button"
+                type="button"
+                disabled={!product.productAvailable || product.stockQuantity < 1}
+                onClick={() => {
+                  const added = addToCart(product);
+                  setCartMessage(
+                    added
+                      ? `${product.name} added to cart.`
+                      : `${product.name} is unavailable or at its stock limit.`
+                  );
                 }}
-                key={id}
               >
-                <Link
-                  to={`/product/${id}`}
-                  style={{ textDecoration: "none", color: "inherit" }}
-                >
-                  <img
-                    src={imageUrl}
-                    alt={name}
-                    style={{
-                      width: "100%",
-                      height: "150px", 
-                      objectFit: "cover",  
-                      padding: "5px",
-                      margin: "0",
-                      borderRadius: "10px 10px 10px 10px", 
-                    }}
-                  />
-                  <div
-                    className="card-body"
-                    style={{
-                      flexGrow: 1,
-                      display: "flex",
-                      flexDirection: "column",
-                      justifyContent: "space-between",
-                      padding: "10px",
-                    }}
-                  >
-                    <div>
-                      <h5
-                        className="card-title"
-                        style={{ margin: "0 0 10px 0", fontSize: "1.2rem" }}
-                      >
-                        {name.toUpperCase()}
-                      </h5>
-                      <i
-                        className="card-brand"
-                        style={{ fontStyle: "italic", fontSize: "0.8rem" }}
-                      >
-                        {"~ " + brand}
-                      </i>
-                    </div>
-                    <hr className="hr-line" style={{ margin: "10px 0" }} />
-                    <div className="home-cart-price">
-                      <h5
-                        className="card-text"
-                        style={{ fontWeight: "600", fontSize: "1.1rem",marginBottom:'5px' }}
-                      >
-                        <i class="bi bi-currency-rupee"></i>
-                        {price}
-                      </h5>
-                    </div>
-                    <button
-                      className="btn-hover color-9"
-                      style={{margin:'10px 25px 0px '  }}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        addToCart(product);
-                      }}
-                      disabled={!productAvailable}
-                    >
-                      {productAvailable ? "Add to Cart" : "Out of Stock"}
-                    </button> 
-                  </div>
-                </Link>
-              </div>
-            );
-          })
-        )}
-      </div>
-    </>
+                {product.productAvailable && product.stockQuantity > 0
+                  ? "Add to cart"
+                  : "Out of stock"}
+              </button>
+            </article>
+          ))}
+        </section>
+      )}
+    </main>
   );
 };
 

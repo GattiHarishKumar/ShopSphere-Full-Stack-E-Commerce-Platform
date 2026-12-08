@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Product image unavailable</title>
+  <rect width="640" height="400" fill="#f1f5f9"/>
+  <path d="M170 260h300l-34-72a30 30 0 0 0-27-17H231a30 30 0 0 0-27 17z" fill="#cbd5e1"/>
+  <circle cx="250" cy="275" r="26" fill="#64748b"/>
+  <circle cx="390" cy="275" r="26" fill="#64748b"/>
+  <path d="M255 171l29-48h72l29 48" fill="none" stroke="#94a3b8" stroke-linecap="round" stroke-width="12"/>
+  <text x="320" y="350" fill="#475569" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">Image coming soon</text>
+</svg>

@@ -1,0 +1,2482 @@
+[
+  {
+    "name": "Samsung Smartphone 01",
+    "brand": "Samsung",
+    "model": "SSPH-PHN-001",
+    "price": 17999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.1-inch OLED display",
+      "color": "Graphite",
+      "features": [
+        "5G connectivity",
+        "optical image stabilization",
+        "fast charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 5g connectivity and optical image stabilization in a 6.1-inch OLED display design.",
+    "releaseDate": "2025-01-01",
+    "productAvailable": true,
+    "stockQuantity": 8
+  },
+  {
+    "name": "Apple Smartphone 02",
+    "brand": "Apple",
+    "model": "SSPH-PHN-002",
+    "price": 22499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.4-inch AMOLED display",
+      "color": "Blue",
+      "features": [
+        "OLED display",
+        "dual-camera system",
+        "all-day battery"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring oled display and dual-camera system in a 6.4-inch AMOLED display design.",
+    "releaseDate": "2025-01-18",
+    "productAvailable": true,
+    "stockQuantity": 13
+  },
+  {
+    "name": "Google Smartphone 03",
+    "brand": "Google",
+    "model": "SSPH-PHN-003",
+    "price": 26999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.7-inch OLED display",
+      "color": "Black",
+      "features": [
+        "120 Hz refresh rate",
+        "stereo speakers",
+        "NFC payments"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 120 hz refresh rate and stereo speakers in a 6.7-inch OLED display design.",
+    "releaseDate": "2025-02-04",
+    "productAvailable": true,
+    "stockQuantity": 18
+  },
+  {
+    "name": "OnePlus Smartphone 04",
+    "brand": "OnePlus",
+    "model": "SSPH-PHN-004",
+    "price": 31499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.1-inch OLED display",
+      "color": "Graphite",
+      "features": [
+        "night photography mode",
+        "IP-rated protection",
+        "USB-C charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring night photography mode and ip-rated protection in a 6.1-inch OLED display design.",
+    "releaseDate": "2025-02-21",
+    "productAvailable": true,
+    "stockQuantity": 23
+  },
+  {
+    "name": "Xiaomi Smartphone 05",
+    "brand": "Xiaomi",
+    "model": "SSPH-PHN-005",
+    "price": 35999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.4-inch AMOLED display",
+      "color": "Blue",
+      "features": [
+        "5G connectivity",
+        "optical image stabilization",
+        "fast charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 5g connectivity and optical image stabilization in a 6.4-inch AMOLED display design.",
+    "releaseDate": "2025-03-10",
+    "productAvailable": true,
+    "stockQuantity": 28
+  },
+  {
+    "name": "Motorola Smartphone 06",
+    "brand": "Motorola",
+    "model": "SSPH-PHN-006",
+    "price": 40499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.7-inch OLED display",
+      "color": "Black",
+      "features": [
+        "OLED display",
+        "dual-camera system",
+        "all-day battery"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring oled display and dual-camera system in a 6.7-inch OLED display design.",
+    "releaseDate": "2025-03-27",
+    "productAvailable": true,
+    "stockQuantity": 33
+  },
+  {
+    "name": "Nothing Smartphone 07",
+    "brand": "Nothing",
+    "model": "SSPH-PHN-007",
+    "price": 44999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.1-inch OLED display",
+      "color": "Graphite",
+      "features": [
+        "120 Hz refresh rate",
+        "stereo speakers",
+        "NFC payments"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 120 hz refresh rate and stereo speakers in a 6.1-inch OLED display design.",
+    "releaseDate": "2025-04-13",
+    "productAvailable": true,
+    "stockQuantity": 38
+  },
+  {
+    "name": "OPPO Smartphone 08",
+    "brand": "OPPO",
+    "model": "SSPH-PHN-008",
+    "price": 49499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.4-inch AMOLED display",
+      "color": "Blue",
+      "features": [
+        "night photography mode",
+        "IP-rated protection",
+        "USB-C charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring night photography mode and ip-rated protection in a 6.4-inch AMOLED display design.",
+    "releaseDate": "2025-04-30",
+    "productAvailable": true,
+    "stockQuantity": 43
+  },
+  {
+    "name": "vivo Smartphone 09",
+    "brand": "vivo",
+    "model": "SSPH-PHN-009",
+    "price": 53999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.7-inch OLED display",
+      "color": "Black",
+      "features": [
+        "5G connectivity",
+        "optical image stabilization",
+        "fast charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 5g connectivity and optical image stabilization in a 6.7-inch OLED display design.",
+    "releaseDate": "2025-05-17",
+    "productAvailable": true,
+    "stockQuantity": 10
+  },
+  {
+    "name": "Sony Smartphone 10",
+    "brand": "Sony",
+    "model": "SSPH-PHN-010",
+    "price": 58499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.1-inch OLED display",
+      "color": "Graphite",
+      "features": [
+        "OLED display",
+        "dual-camera system",
+        "all-day battery"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring oled display and dual-camera system in a 6.1-inch OLED display design.",
+    "releaseDate": "2025-06-03",
+    "productAvailable": true,
+    "stockQuantity": 15
+  },
+  {
+    "name": "realme Smartphone 11",
+    "brand": "realme",
+    "model": "SSPH-PHN-011",
+    "price": 62999,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.4-inch AMOLED display",
+      "color": "Blue",
+      "features": [
+        "120 Hz refresh rate",
+        "stereo speakers",
+        "NFC payments"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring 120 hz refresh rate and stereo speakers in a 6.4-inch AMOLED display design.",
+    "releaseDate": "2025-06-20",
+    "productAvailable": true,
+    "stockQuantity": 20
+  },
+  {
+    "name": "Nokia Smartphone 12",
+    "brand": "Nokia",
+    "model": "SSPH-PHN-012",
+    "price": 67499,
+    "category": "Smartphones",
+    "specifications": {
+      "size": "6.7-inch OLED display",
+      "color": "Black",
+      "features": [
+        "night photography mode",
+        "IP-rated protection",
+        "USB-C charging"
+      ]
+    },
+    "description": "A pocket-ready phone for streaming, photography, and everyday communication, featuring night photography mode and ip-rated protection in a 6.7-inch OLED display design.",
+    "releaseDate": "2025-07-07",
+    "productAvailable": true,
+    "stockQuantity": 25
+  },
+  {
+    "name": "Apple Tablet 01",
+    "brand": "Apple",
+    "model": "SSPH-TAB-001",
+    "price": 14999,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.1-inch display",
+      "color": "Space Gray",
+      "features": [
+        "multi-window productivity",
+        "quad speakers",
+        "USB-C charging"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring multi-window productivity and quad speakers in a 10.1-inch display design.",
+    "releaseDate": "2025-01-24",
+    "productAvailable": true,
+    "stockQuantity": 15
+  },
+  {
+    "name": "Samsung Tablet 02",
+    "brand": "Samsung",
+    "model": "SSPH-TAB-002",
+    "price": 18499,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.9-inch display",
+      "color": "Blue",
+      "features": [
+        "stylus support",
+        "high-resolution display",
+        "Wi-Fi 6"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring stylus support and high-resolution display in a 10.9-inch display design.",
+    "releaseDate": "2025-02-10",
+    "productAvailable": true,
+    "stockQuantity": 20
+  },
+  {
+    "name": "Lenovo Tablet 03",
+    "brand": "Lenovo",
+    "model": "SSPH-TAB-003",
+    "price": 21999,
+    "category": "Tablets",
+    "specifications": {
+      "size": "11.5-inch display",
+      "color": "Graphite",
+      "features": [
+        "parental controls",
+        "all-day battery",
+        "expandable storage"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring parental controls and all-day battery in a 11.5-inch display design.",
+    "releaseDate": "2025-02-27",
+    "productAvailable": true,
+    "stockQuantity": 25
+  },
+  {
+    "name": "Xiaomi Tablet 04",
+    "brand": "Xiaomi",
+    "model": "SSPH-TAB-004",
+    "price": 25499,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.1-inch display",
+      "color": "Silver",
+      "features": [
+        "keyboard accessory support",
+        "video-call camera",
+        "fast charging"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring keyboard accessory support and video-call camera in a 10.1-inch display design.",
+    "releaseDate": "2025-03-16",
+    "productAvailable": true,
+    "stockQuantity": 30
+  },
+  {
+    "name": "OnePlus Tablet 05",
+    "brand": "OnePlus",
+    "model": "SSPH-TAB-005",
+    "price": 28999,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.9-inch display",
+      "color": "Starlight",
+      "features": [
+        "multi-window productivity",
+        "quad speakers",
+        "USB-C charging"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring multi-window productivity and quad speakers in a 10.9-inch display design.",
+    "releaseDate": "2025-04-02",
+    "productAvailable": true,
+    "stockQuantity": 35
+  },
+  {
+    "name": "Microsoft Tablet 06",
+    "brand": "Microsoft",
+    "model": "SSPH-TAB-006",
+    "price": 32499,
+    "category": "Tablets",
+    "specifications": {
+      "size": "11.5-inch display",
+      "color": "Space Gray",
+      "features": [
+        "stylus support",
+        "high-resolution display",
+        "Wi-Fi 6"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring stylus support and high-resolution display in a 11.5-inch display design.",
+    "releaseDate": "2025-04-19",
+    "productAvailable": true,
+    "stockQuantity": 40
+  },
+  {
+    "name": "Amazon Tablet 07",
+    "brand": "Amazon",
+    "model": "SSPH-TAB-007",
+    "price": 35999,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.1-inch display",
+      "color": "Blue",
+      "features": [
+        "parental controls",
+        "all-day battery",
+        "expandable storage"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring parental controls and all-day battery in a 10.1-inch display design.",
+    "releaseDate": "2025-05-06",
+    "productAvailable": true,
+    "stockQuantity": 45
+  },
+  {
+    "name": "Huawei Tablet 08",
+    "brand": "Huawei",
+    "model": "SSPH-TAB-008",
+    "price": 39499,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.9-inch display",
+      "color": "Graphite",
+      "features": [
+        "keyboard accessory support",
+        "video-call camera",
+        "fast charging"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring keyboard accessory support and video-call camera in a 10.9-inch display design.",
+    "releaseDate": "2025-05-23",
+    "productAvailable": true,
+    "stockQuantity": 12
+  },
+  {
+    "name": "Nokia Tablet 09",
+    "brand": "Nokia",
+    "model": "SSPH-TAB-009",
+    "price": 42999,
+    "category": "Tablets",
+    "specifications": {
+      "size": "11.5-inch display",
+      "color": "Silver",
+      "features": [
+        "multi-window productivity",
+        "quad speakers",
+        "USB-C charging"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring multi-window productivity and quad speakers in a 11.5-inch display design.",
+    "releaseDate": "2025-06-09",
+    "productAvailable": true,
+    "stockQuantity": 17
+  },
+  {
+    "name": "Honor Tablet 10",
+    "brand": "Honor",
+    "model": "SSPH-TAB-010",
+    "price": 46499,
+    "category": "Tablets",
+    "specifications": {
+      "size": "10.1-inch display",
+      "color": "Starlight",
+      "features": [
+        "stylus support",
+        "high-resolution display",
+        "Wi-Fi 6"
+      ]
+    },
+    "description": "A versatile tablet for reading, video calls, learning, and light productivity, featuring stylus support and high-resolution display in a 10.1-inch display design.",
+    "releaseDate": "2025-06-26",
+    "productAvailable": true,
+    "stockQuantity": 22
+  },
+  {
+    "name": "Dell Laptop 01",
+    "brand": "Dell",
+    "model": "SSPH-LAP-001",
+    "price": 42999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "13.3-inch display",
+      "color": "Silver",
+      "features": [
+        "16 GB memory",
+        "512 GB SSD",
+        "Wi-Fi 6E"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring 16 gb memory and 512 gb ssd in a 13.3-inch display design.",
+    "releaseDate": "2025-02-16",
+    "productAvailable": true,
+    "stockQuantity": 22
+  },
+  {
+    "name": "HP Laptop 02",
+    "brand": "HP",
+    "model": "SSPH-LAP-002",
+    "price": 49499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "14-inch display",
+      "color": "Midnight",
+      "features": [
+        "backlit keyboard",
+        "1080p webcam",
+        "USB-C power delivery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring backlit keyboard and 1080p webcam in a 14-inch display design.",
+    "releaseDate": "2025-03-05",
+    "productAvailable": true,
+    "stockQuantity": 27
+  },
+  {
+    "name": "Lenovo Laptop 03",
+    "brand": "Lenovo",
+    "model": "SSPH-LAP-003",
+    "price": 55999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "15.6-inch display",
+      "color": "Platinum",
+      "features": [
+        "integrated graphics",
+        "fingerprint reader",
+        "fast SSD storage"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring integrated graphics and fingerprint reader in a 15.6-inch display design.",
+    "releaseDate": "2025-03-22",
+    "productAvailable": true,
+    "stockQuantity": 32
+  },
+  {
+    "name": "Apple Laptop 04",
+    "brand": "Apple",
+    "model": "SSPH-LAP-004",
+    "price": 62499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "16-inch display",
+      "color": "Graphite",
+      "features": [
+        "high-refresh display",
+        "stereo speakers",
+        "all-day battery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring high-refresh display and stereo speakers in a 16-inch display design.",
+    "releaseDate": "2025-04-08",
+    "productAvailable": true,
+    "stockQuantity": 37
+  },
+  {
+    "name": "ASUS Laptop 05",
+    "brand": "ASUS",
+    "model": "SSPH-LAP-005",
+    "price": 68999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "13.3-inch display",
+      "color": "Blue",
+      "features": [
+        "16 GB memory",
+        "512 GB SSD",
+        "Wi-Fi 6E"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring 16 gb memory and 512 gb ssd in a 13.3-inch display design.",
+    "releaseDate": "2025-04-25",
+    "productAvailable": true,
+    "stockQuantity": 42
+  },
+  {
+    "name": "Acer Laptop 06",
+    "brand": "Acer",
+    "model": "SSPH-LAP-006",
+    "price": 75499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "14-inch display",
+      "color": "Silver",
+      "features": [
+        "backlit keyboard",
+        "1080p webcam",
+        "USB-C power delivery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring backlit keyboard and 1080p webcam in a 14-inch display design.",
+    "releaseDate": "2025-05-12",
+    "productAvailable": true,
+    "stockQuantity": 9
+  },
+  {
+    "name": "Microsoft Laptop 07",
+    "brand": "Microsoft",
+    "model": "SSPH-LAP-007",
+    "price": 81999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "15.6-inch display",
+      "color": "Midnight",
+      "features": [
+        "integrated graphics",
+        "fingerprint reader",
+        "fast SSD storage"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring integrated graphics and fingerprint reader in a 15.6-inch display design.",
+    "releaseDate": "2025-05-29",
+    "productAvailable": true,
+    "stockQuantity": 14
+  },
+  {
+    "name": "MSI Laptop 08",
+    "brand": "MSI",
+    "model": "SSPH-LAP-008",
+    "price": 88499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "16-inch display",
+      "color": "Platinum",
+      "features": [
+        "high-refresh display",
+        "stereo speakers",
+        "all-day battery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring high-refresh display and stereo speakers in a 16-inch display design.",
+    "releaseDate": "2025-06-15",
+    "productAvailable": true,
+    "stockQuantity": 19
+  },
+  {
+    "name": "Samsung Laptop 09",
+    "brand": "Samsung",
+    "model": "SSPH-LAP-009",
+    "price": 94999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "13.3-inch display",
+      "color": "Graphite",
+      "features": [
+        "16 GB memory",
+        "512 GB SSD",
+        "Wi-Fi 6E"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring 16 gb memory and 512 gb ssd in a 13.3-inch display design.",
+    "releaseDate": "2025-07-02",
+    "productAvailable": true,
+    "stockQuantity": 24
+  },
+  {
+    "name": "LG Laptop 10",
+    "brand": "LG",
+    "model": "SSPH-LAP-010",
+    "price": 101499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "14-inch display",
+      "color": "Blue",
+      "features": [
+        "backlit keyboard",
+        "1080p webcam",
+        "USB-C power delivery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring backlit keyboard and 1080p webcam in a 14-inch display design.",
+    "releaseDate": "2025-07-19",
+    "productAvailable": true,
+    "stockQuantity": 29
+  },
+  {
+    "name": "Huawei Laptop 11",
+    "brand": "Huawei",
+    "model": "SSPH-LAP-011",
+    "price": 107999,
+    "category": "Laptops",
+    "specifications": {
+      "size": "15.6-inch display",
+      "color": "Silver",
+      "features": [
+        "integrated graphics",
+        "fingerprint reader",
+        "fast SSD storage"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring integrated graphics and fingerprint reader in a 15.6-inch display design.",
+    "releaseDate": "2025-08-05",
+    "productAvailable": true,
+    "stockQuantity": 34
+  },
+  {
+    "name": "Honor Laptop 12",
+    "brand": "Honor",
+    "model": "SSPH-LAP-012",
+    "price": 114499,
+    "category": "Laptops",
+    "specifications": {
+      "size": "16-inch display",
+      "color": "Midnight",
+      "features": [
+        "high-refresh display",
+        "stereo speakers",
+        "all-day battery"
+      ]
+    },
+    "description": "A dependable notebook computer suited to work, study, and everyday multitasking, featuring high-refresh display and stereo speakers in a 16-inch display design.",
+    "releaseDate": "2025-08-22",
+    "productAvailable": true,
+    "stockQuantity": 39
+  },
+  {
+    "name": "LG Monitor 01",
+    "brand": "LG",
+    "model": "SSPH-MON-001",
+    "price": 8499,
+    "category": "Monitors",
+    "specifications": {
+      "size": "24-inch IPS panel",
+      "color": "Matte Black",
+      "features": [
+        "QHD resolution",
+        "height-adjustable stand",
+        "low-blue-light mode"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring qhd resolution and height-adjustable stand in a 24-inch IPS panel design.",
+    "releaseDate": "2025-03-11",
+    "productAvailable": true,
+    "stockQuantity": 29
+  },
+  {
+    "name": "Samsung Monitor 02",
+    "brand": "Samsung",
+    "model": "SSPH-MON-002",
+    "price": 12999,
+    "category": "Monitors",
+    "specifications": {
+      "size": "27-inch IPS panel",
+      "color": "Silver",
+      "features": [
+        "4K resolution",
+        "adaptive sync",
+        "flicker-free viewing"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring 4k resolution and adaptive sync in a 27-inch IPS panel design.",
+    "releaseDate": "2025-03-28",
+    "productAvailable": true,
+    "stockQuantity": 34
+  },
+  {
+    "name": "Dell Monitor 03",
+    "brand": "Dell",
+    "model": "SSPH-MON-003",
+    "price": 17499,
+    "category": "Monitors",
+    "specifications": {
+      "size": "32-inch VA panel",
+      "color": "White",
+      "features": [
+        "100 Hz refresh rate",
+        "HDMI and DisplayPort",
+        "VESA mount compatible"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring 100 hz refresh rate and hdmi and displayport in a 32-inch VA panel design.",
+    "releaseDate": "2025-04-14",
+    "productAvailable": true,
+    "stockQuantity": 39
+  },
+  {
+    "name": "BenQ Monitor 04",
+    "brand": "BenQ",
+    "model": "SSPH-MON-004",
+    "price": 21999,
+    "category": "Monitors",
+    "specifications": {
+      "size": "24-inch IPS panel",
+      "color": "Matte Black",
+      "features": [
+        "wide color gamut",
+        "built-in speakers",
+        "anti-glare coating"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring wide color gamut and built-in speakers in a 24-inch IPS panel design.",
+    "releaseDate": "2025-05-01",
+    "productAvailable": true,
+    "stockQuantity": 44
+  },
+  {
+    "name": "ASUS Monitor 05",
+    "brand": "ASUS",
+    "model": "SSPH-MON-005",
+    "price": 26499,
+    "category": "Monitors",
+    "specifications": {
+      "size": "27-inch IPS panel",
+      "color": "Silver",
+      "features": [
+        "QHD resolution",
+        "height-adjustable stand",
+        "low-blue-light mode"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring qhd resolution and height-adjustable stand in a 27-inch IPS panel design.",
+    "releaseDate": "2025-05-18",
+    "productAvailable": true,
+    "stockQuantity": 11
+  },
+  {
+    "name": "Acer Monitor 06",
+    "brand": "Acer",
+    "model": "SSPH-MON-006",
+    "price": 30999,
+    "category": "Monitors",
+    "specifications": {
+      "size": "32-inch VA panel",
+      "color": "White",
+      "features": [
+        "4K resolution",
+        "adaptive sync",
+        "flicker-free viewing"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring 4k resolution and adaptive sync in a 32-inch VA panel design.",
+    "releaseDate": "2025-06-04",
+    "productAvailable": true,
+    "stockQuantity": 16
+  },
+  {
+    "name": "ViewSonic Monitor 07",
+    "brand": "ViewSonic",
+    "model": "SSPH-MON-007",
+    "price": 35499,
+    "category": "Monitors",
+    "specifications": {
+      "size": "24-inch IPS panel",
+      "color": "Matte Black",
+      "features": [
+        "100 Hz refresh rate",
+        "HDMI and DisplayPort",
+        "VESA mount compatible"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring 100 hz refresh rate and hdmi and displayport in a 24-inch IPS panel design.",
+    "releaseDate": "2025-06-21",
+    "productAvailable": true,
+    "stockQuantity": 21
+  },
+  {
+    "name": "Philips Monitor 08",
+    "brand": "Philips",
+    "model": "SSPH-MON-008",
+    "price": 39999,
+    "category": "Monitors",
+    "specifications": {
+      "size": "27-inch IPS panel",
+      "color": "Silver",
+      "features": [
+        "wide color gamut",
+        "built-in speakers",
+        "anti-glare coating"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring wide color gamut and built-in speakers in a 27-inch IPS panel design.",
+    "releaseDate": "2025-07-08",
+    "productAvailable": true,
+    "stockQuantity": 26
+  },
+  {
+    "name": "AOC Monitor 09",
+    "brand": "AOC",
+    "model": "SSPH-MON-009",
+    "price": 44499,
+    "category": "Monitors",
+    "specifications": {
+      "size": "32-inch VA panel",
+      "color": "White",
+      "features": [
+        "QHD resolution",
+        "height-adjustable stand",
+        "low-blue-light mode"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring qhd resolution and height-adjustable stand in a 32-inch VA panel design.",
+    "releaseDate": "2025-07-25",
+    "productAvailable": true,
+    "stockQuantity": 31
+  },
+  {
+    "name": "Lenovo Monitor 10",
+    "brand": "Lenovo",
+    "model": "SSPH-MON-010",
+    "price": 48999,
+    "category": "Monitors",
+    "specifications": {
+      "size": "24-inch IPS panel",
+      "color": "Matte Black",
+      "features": [
+        "4K resolution",
+        "adaptive sync",
+        "flicker-free viewing"
+      ]
+    },
+    "description": "A clear, comfortable external display for home offices, creative tasks, and entertainment, featuring 4k resolution and adaptive sync in a 24-inch IPS panel design.",
+    "releaseDate": "2025-08-11",
+    "productAvailable": true,
+    "stockQuantity": 36
+  },
+  {
+    "name": "Samsung Smart Television 01",
+    "brand": "Samsung",
+    "model": "SSPH-TV-001",
+    "price": 24999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "43-inch screen",
+      "color": "Black",
+      "features": [
+        "4K UHD resolution",
+        "HDR support",
+        "voice remote"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring 4k uhd resolution and hdr support in a 43-inch screen design.",
+    "releaseDate": "2025-04-03",
+    "productAvailable": true,
+    "stockQuantity": 36
+  },
+  {
+    "name": "LG Smart Television 02",
+    "brand": "LG",
+    "model": "SSPH-TV-002",
+    "price": 33999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "50-inch screen",
+      "color": "Titanium",
+      "features": [
+        "Google TV interface",
+        "Dolby Audio",
+        "dual-band Wi-Fi"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring google tv interface and dolby audio in a 50-inch screen design.",
+    "releaseDate": "2025-04-20",
+    "productAvailable": true,
+    "stockQuantity": 41
+  },
+  {
+    "name": "Sony Smart Television 03",
+    "brand": "Sony",
+    "model": "SSPH-TV-003",
+    "price": 42999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "55-inch screen",
+      "color": "Graphite",
+      "features": [
+        "120 Hz motion processing",
+        "multiple HDMI ports",
+        "screen mirroring"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring 120 hz motion processing and multiple hdmi ports in a 55-inch screen design.",
+    "releaseDate": "2025-05-07",
+    "productAvailable": true,
+    "stockQuantity": 8
+  },
+  {
+    "name": "TCL Smart Television 04",
+    "brand": "TCL",
+    "model": "SSPH-TV-004",
+    "price": 51999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "65-inch screen",
+      "color": "Black",
+      "features": [
+        "QLED color",
+        "streaming apps",
+        "Bluetooth audio output"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring qled color and streaming apps in a 65-inch screen design.",
+    "releaseDate": "2025-05-24",
+    "productAvailable": true,
+    "stockQuantity": 13
+  },
+  {
+    "name": "Hisense Smart Television 05",
+    "brand": "Hisense",
+    "model": "SSPH-TV-005",
+    "price": 60999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "43-inch screen",
+      "color": "Titanium",
+      "features": [
+        "4K UHD resolution",
+        "HDR support",
+        "voice remote"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring 4k uhd resolution and hdr support in a 43-inch screen design.",
+    "releaseDate": "2025-06-10",
+    "productAvailable": true,
+    "stockQuantity": 18
+  },
+  {
+    "name": "Xiaomi Smart Television 06",
+    "brand": "Xiaomi",
+    "model": "SSPH-TV-006",
+    "price": 69999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "50-inch screen",
+      "color": "Graphite",
+      "features": [
+        "Google TV interface",
+        "Dolby Audio",
+        "dual-band Wi-Fi"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring google tv interface and dolby audio in a 50-inch screen design.",
+    "releaseDate": "2025-06-27",
+    "productAvailable": true,
+    "stockQuantity": 23
+  },
+  {
+    "name": "Panasonic Smart Television 07",
+    "brand": "Panasonic",
+    "model": "SSPH-TV-007",
+    "price": 78999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "55-inch screen",
+      "color": "Black",
+      "features": [
+        "120 Hz motion processing",
+        "multiple HDMI ports",
+        "screen mirroring"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring 120 hz motion processing and multiple hdmi ports in a 55-inch screen design.",
+    "releaseDate": "2025-07-14",
+    "productAvailable": true,
+    "stockQuantity": 28
+  },
+  {
+    "name": "Philips Smart Television 08",
+    "brand": "Philips",
+    "model": "SSPH-TV-008",
+    "price": 87999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "65-inch screen",
+      "color": "Titanium",
+      "features": [
+        "QLED color",
+        "streaming apps",
+        "Bluetooth audio output"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring qled color and streaming apps in a 65-inch screen design.",
+    "releaseDate": "2025-07-31",
+    "productAvailable": true,
+    "stockQuantity": 33
+  },
+  {
+    "name": "Toshiba Smart Television 09",
+    "brand": "Toshiba",
+    "model": "SSPH-TV-009",
+    "price": 96999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "43-inch screen",
+      "color": "Graphite",
+      "features": [
+        "4K UHD resolution",
+        "HDR support",
+        "voice remote"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring 4k uhd resolution and hdr support in a 43-inch screen design.",
+    "releaseDate": "2025-08-17",
+    "productAvailable": true,
+    "stockQuantity": 38
+  },
+  {
+    "name": "Vu Smart Television 10",
+    "brand": "Vu",
+    "model": "SSPH-TV-010",
+    "price": 105999,
+    "category": "Televisions",
+    "specifications": {
+      "size": "50-inch screen",
+      "color": "Black",
+      "features": [
+        "Google TV interface",
+        "Dolby Audio",
+        "dual-band Wi-Fi"
+      ]
+    },
+    "description": "A connected television for films, live programming, games, and streaming services, featuring google tv interface and dolby audio in a 50-inch screen design.",
+    "releaseDate": "2025-09-03",
+    "productAvailable": true,
+    "stockQuantity": 43
+  },
+  {
+    "name": "Sony Wireless Headphones 01",
+    "brand": "Sony",
+    "model": "SSPH-AUD-001",
+    "price": 2499,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Over-ear fit",
+      "color": "Black",
+      "features": [
+        "active noise cancellation",
+        "Bluetooth multipoint",
+        "30-hour battery"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring active noise cancellation and bluetooth multipoint in a Over-ear fit design.",
+    "releaseDate": "2025-04-26",
+    "productAvailable": true,
+    "stockQuantity": 43
+  },
+  {
+    "name": "Bose Wireless Headphones 02",
+    "brand": "Bose",
+    "model": "SSPH-AUD-002",
+    "price": 4699,
+    "category": "Headphones",
+    "specifications": {
+      "size": "On-ear fit",
+      "color": "Navy",
+      "features": [
+        "spatial audio mode",
+        "fold-flat hinges",
+        "USB-C charging"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring spatial audio mode and fold-flat hinges in a On-ear fit design.",
+    "releaseDate": "2025-05-13",
+    "productAvailable": true,
+    "stockQuantity": 10
+  },
+  {
+    "name": "JBL Wireless Headphones 03",
+    "brand": "JBL",
+    "model": "SSPH-AUD-003",
+    "price": 6899,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Foldable over-ear fit",
+      "color": "Red",
+      "features": [
+        "ambient listening mode",
+        "built-in microphone",
+        "quick-charge support"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring ambient listening mode and built-in microphone in a Foldable over-ear fit design.",
+    "releaseDate": "2025-05-30",
+    "productAvailable": true,
+    "stockQuantity": 15
+  },
+  {
+    "name": "Sennheiser Wireless Headphones 04",
+    "brand": "Sennheiser",
+    "model": "SSPH-AUD-004",
+    "price": 9099,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Over-ear fit",
+      "color": "White",
+      "features": [
+        "high-resolution audio",
+        "soft memory-foam cushions",
+        "travel case included"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring high-resolution audio and soft memory-foam cushions in a Over-ear fit design.",
+    "releaseDate": "2025-06-16",
+    "productAvailable": true,
+    "stockQuantity": 20
+  },
+  {
+    "name": "Audio-Technica Wireless Headphones 05",
+    "brand": "Audio-Technica",
+    "model": "SSPH-AUD-005",
+    "price": 11299,
+    "category": "Headphones",
+    "specifications": {
+      "size": "On-ear fit",
+      "color": "Sand",
+      "features": [
+        "active noise cancellation",
+        "Bluetooth multipoint",
+        "30-hour battery"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring active noise cancellation and bluetooth multipoint in a On-ear fit design.",
+    "releaseDate": "2025-07-03",
+    "productAvailable": true,
+    "stockQuantity": 25
+  },
+  {
+    "name": "Anker Wireless Headphones 06",
+    "brand": "Anker",
+    "model": "SSPH-AUD-006",
+    "price": 13499,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Foldable over-ear fit",
+      "color": "Black",
+      "features": [
+        "spatial audio mode",
+        "fold-flat hinges",
+        "USB-C charging"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring spatial audio mode and fold-flat hinges in a Foldable over-ear fit design.",
+    "releaseDate": "2025-07-20",
+    "productAvailable": true,
+    "stockQuantity": 30
+  },
+  {
+    "name": "Skullcandy Wireless Headphones 07",
+    "brand": "Skullcandy",
+    "model": "SSPH-AUD-007",
+    "price": 15699,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Over-ear fit",
+      "color": "Navy",
+      "features": [
+        "ambient listening mode",
+        "built-in microphone",
+        "quick-charge support"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring ambient listening mode and built-in microphone in a Over-ear fit design.",
+    "releaseDate": "2025-08-06",
+    "productAvailable": true,
+    "stockQuantity": 35
+  },
+  {
+    "name": "Beats Wireless Headphones 08",
+    "brand": "Beats",
+    "model": "SSPH-AUD-008",
+    "price": 17899,
+    "category": "Headphones",
+    "specifications": {
+      "size": "On-ear fit",
+      "color": "Red",
+      "features": [
+        "high-resolution audio",
+        "soft memory-foam cushions",
+        "travel case included"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring high-resolution audio and soft memory-foam cushions in a On-ear fit design.",
+    "releaseDate": "2025-08-23",
+    "productAvailable": true,
+    "stockQuantity": 40
+  },
+  {
+    "name": "Nothing Wireless Headphones 09",
+    "brand": "Nothing",
+    "model": "SSPH-AUD-009",
+    "price": 20099,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Foldable over-ear fit",
+      "color": "White",
+      "features": [
+        "active noise cancellation",
+        "Bluetooth multipoint",
+        "30-hour battery"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring active noise cancellation and bluetooth multipoint in a Foldable over-ear fit design.",
+    "releaseDate": "2025-09-09",
+    "productAvailable": true,
+    "stockQuantity": 45
+  },
+  {
+    "name": "boAt Wireless Headphones 10",
+    "brand": "boAt",
+    "model": "SSPH-AUD-010",
+    "price": 22299,
+    "category": "Headphones",
+    "specifications": {
+      "size": "Over-ear fit",
+      "color": "Sand",
+      "features": [
+        "spatial audio mode",
+        "fold-flat hinges",
+        "USB-C charging"
+      ]
+    },
+    "description": "Comfortable wireless listening for commutes, calls, focused work, and music, featuring spatial audio mode and fold-flat hinges in a Over-ear fit design.",
+    "releaseDate": "2025-09-26",
+    "productAvailable": true,
+    "stockQuantity": 12
+  },
+  {
+    "name": "JBL Bluetooth Speaker 01",
+    "brand": "JBL",
+    "model": "SSPH-SPK-001",
+    "price": 1999,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Compact 12 cm body",
+      "color": "Black",
+      "features": [
+        "Bluetooth 5.3",
+        "12-hour playback",
+        "USB-C charging"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring bluetooth 5.3 and 12-hour playback in a Compact 12 cm body design.",
+    "releaseDate": "2025-05-19",
+    "productAvailable": true,
+    "stockQuantity": 12
+  },
+  {
+    "name": "Bose Bluetooth Speaker 02",
+    "brand": "Bose",
+    "model": "SSPH-SPK-002",
+    "price": 3599,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Portable 18 cm body",
+      "color": "Red",
+      "features": [
+        "stereo pairing",
+        "water-resistant enclosure",
+        "built-in microphone"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring stereo pairing and water-resistant enclosure in a Portable 18 cm body design.",
+    "releaseDate": "2025-06-05",
+    "productAvailable": true,
+    "stockQuantity": 17
+  },
+  {
+    "name": "Sony Bluetooth Speaker 03",
+    "brand": "Sony",
+    "model": "SSPH-SPK-003",
+    "price": 5199,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Room-filling 25 cm body",
+      "color": "Cream",
+      "features": [
+        "360-degree sound",
+        "bass enhancement",
+        "carry strap included"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring 360-degree sound and bass enhancement in a Room-filling 25 cm body design.",
+    "releaseDate": "2025-06-22",
+    "productAvailable": true,
+    "stockQuantity": 22
+  },
+  {
+    "name": "Marshall Bluetooth Speaker 04",
+    "brand": "Marshall",
+    "model": "SSPH-SPK-004",
+    "price": 6799,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Compact 12 cm body",
+      "color": "Blue",
+      "features": [
+        "multi-device pairing",
+        "voice assistant support",
+        "portable design"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring multi-device pairing and voice assistant support in a Compact 12 cm body design.",
+    "releaseDate": "2025-07-09",
+    "productAvailable": true,
+    "stockQuantity": 27
+  },
+  {
+    "name": "Anker Bluetooth Speaker 05",
+    "brand": "Anker",
+    "model": "SSPH-SPK-005",
+    "price": 8399,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Portable 18 cm body",
+      "color": "Forest Green",
+      "features": [
+        "Bluetooth 5.3",
+        "12-hour playback",
+        "USB-C charging"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring bluetooth 5.3 and 12-hour playback in a Portable 18 cm body design.",
+    "releaseDate": "2025-07-26",
+    "productAvailable": true,
+    "stockQuantity": 32
+  },
+  {
+    "name": "boAt Bluetooth Speaker 06",
+    "brand": "boAt",
+    "model": "SSPH-SPK-006",
+    "price": 9999,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Room-filling 25 cm body",
+      "color": "Black",
+      "features": [
+        "stereo pairing",
+        "water-resistant enclosure",
+        "built-in microphone"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring stereo pairing and water-resistant enclosure in a Room-filling 25 cm body design.",
+    "releaseDate": "2025-08-12",
+    "productAvailable": true,
+    "stockQuantity": 37
+  },
+  {
+    "name": "Ultimate Ears Bluetooth Speaker 07",
+    "brand": "Ultimate Ears",
+    "model": "SSPH-SPK-007",
+    "price": 11599,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Compact 12 cm body",
+      "color": "Red",
+      "features": [
+        "360-degree sound",
+        "bass enhancement",
+        "carry strap included"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring 360-degree sound and bass enhancement in a Compact 12 cm body design.",
+    "releaseDate": "2025-08-29",
+    "productAvailable": true,
+    "stockQuantity": 42
+  },
+  {
+    "name": "Tribit Bluetooth Speaker 08",
+    "brand": "Tribit",
+    "model": "SSPH-SPK-008",
+    "price": 13199,
+    "category": "Speakers",
+    "specifications": {
+      "size": "Portable 18 cm body",
+      "color": "Cream",
+      "features": [
+        "multi-device pairing",
+        "voice assistant support",
+        "portable design"
+      ]
+    },
+    "description": "A portable speaker for clear everyday audio at home, outdoors, or on the move, featuring multi-device pairing and voice assistant support in a Portable 18 cm body design.",
+    "releaseDate": "2025-09-15",
+    "productAvailable": true,
+    "stockQuantity": 9
+  },
+  {
+    "name": "Canon Digital Camera 01",
+    "brand": "Canon",
+    "model": "SSPH-CAM-001",
+    "price": 33999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Compact 128 × 74 mm body",
+      "color": "Black",
+      "features": [
+        "24 MP sensor",
+        "4K video recording",
+        "Wi-Fi image transfer"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring 24 mp sensor and 4k video recording in a Compact 128 × 74 mm body design.",
+    "releaseDate": "2025-06-11",
+    "productAvailable": true,
+    "stockQuantity": 19
+  },
+  {
+    "name": "Nikon Digital Camera 02",
+    "brand": "Nikon",
+    "model": "SSPH-CAM-002",
+    "price": 45999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Mirrorless 132 × 91 mm body",
+      "color": "Charcoal",
+      "features": [
+        "in-body image stabilization",
+        "eye-detection autofocus",
+        "USB-C charging"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring in-body image stabilization and eye-detection autofocus in a Mirrorless 132 × 91 mm body design.",
+    "releaseDate": "2025-06-28",
+    "productAvailable": true,
+    "stockQuantity": 24
+  },
+  {
+    "name": "Sony Digital Camera 03",
+    "brand": "Sony",
+    "model": "SSPH-CAM-003",
+    "price": 57999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Action camera 72 × 55 mm body",
+      "color": "Silver",
+      "features": [
+        "weather-sealed body",
+        "touchscreen controls",
+        "interchangeable lens mount"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring weather-sealed body and touchscreen controls in a Action camera 72 × 55 mm body design.",
+    "releaseDate": "2025-07-15",
+    "productAvailable": true,
+    "stockQuantity": 29
+  },
+  {
+    "name": "Fujifilm Digital Camera 04",
+    "brand": "Fujifilm",
+    "model": "SSPH-CAM-004",
+    "price": 69999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Compact 128 × 74 mm body",
+      "color": "Black",
+      "features": [
+        "wide-angle lens",
+        "slow-motion video",
+        "rugged travel housing"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring wide-angle lens and slow-motion video in a Compact 128 × 74 mm body design.",
+    "releaseDate": "2025-08-01",
+    "productAvailable": true,
+    "stockQuantity": 34
+  },
+  {
+    "name": "Panasonic Digital Camera 05",
+    "brand": "Panasonic",
+    "model": "SSPH-CAM-005",
+    "price": 81999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Mirrorless 132 × 91 mm body",
+      "color": "Charcoal",
+      "features": [
+        "24 MP sensor",
+        "4K video recording",
+        "Wi-Fi image transfer"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring 24 mp sensor and 4k video recording in a Mirrorless 132 × 91 mm body design.",
+    "releaseDate": "2025-08-18",
+    "productAvailable": true,
+    "stockQuantity": 39
+  },
+  {
+    "name": "OM System Digital Camera 06",
+    "brand": "OM System",
+    "model": "SSPH-CAM-006",
+    "price": 93999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Action camera 72 × 55 mm body",
+      "color": "Silver",
+      "features": [
+        "in-body image stabilization",
+        "eye-detection autofocus",
+        "USB-C charging"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring in-body image stabilization and eye-detection autofocus in a Action camera 72 × 55 mm body design.",
+    "releaseDate": "2025-09-04",
+    "productAvailable": true,
+    "stockQuantity": 44
+  },
+  {
+    "name": "GoPro Digital Camera 07",
+    "brand": "GoPro",
+    "model": "SSPH-CAM-007",
+    "price": 105999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Compact 128 × 74 mm body",
+      "color": "Black",
+      "features": [
+        "weather-sealed body",
+        "touchscreen controls",
+        "interchangeable lens mount"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring weather-sealed body and touchscreen controls in a Compact 128 × 74 mm body design.",
+    "releaseDate": "2025-09-21",
+    "productAvailable": true,
+    "stockQuantity": 11
+  },
+  {
+    "name": "DJI Digital Camera 08",
+    "brand": "DJI",
+    "model": "SSPH-CAM-008",
+    "price": 117999,
+    "category": "Cameras",
+    "specifications": {
+      "size": "Mirrorless 132 × 91 mm body",
+      "color": "Charcoal",
+      "features": [
+        "wide-angle lens",
+        "slow-motion video",
+        "rugged travel housing"
+      ]
+    },
+    "description": "A digital camera for capturing travel, family moments, and creative video projects, featuring wide-angle lens and slow-motion video in a Mirrorless 132 × 91 mm body design.",
+    "releaseDate": "2025-10-08",
+    "productAvailable": true,
+    "stockQuantity": 16
+  },
+  {
+    "name": "Philips Kitchen Appliance 01",
+    "brand": "Philips",
+    "model": "SSPH-KIT-001",
+    "price": 4999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "3.5 L cooking capacity",
+      "color": "Black",
+      "features": [
+        "digital presets",
+        "timer with auto shut-off",
+        "easy-clean interior"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring digital presets and timer with auto shut-off in a 3.5 L cooking capacity design.",
+    "releaseDate": "2025-07-04",
+    "productAvailable": true,
+    "stockQuantity": 26
+  },
+  {
+    "name": "Panasonic Kitchen Appliance 02",
+    "brand": "Panasonic",
+    "model": "SSPH-KIT-002",
+    "price": 7499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "5 L cooking capacity",
+      "color": "White",
+      "features": [
+        "energy-efficient motor",
+        "variable temperature control",
+        "removable accessories"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring energy-efficient motor and variable temperature control in a 5 L cooking capacity design.",
+    "releaseDate": "2025-07-21",
+    "productAvailable": true,
+    "stockQuantity": 31
+  },
+  {
+    "name": "LG Kitchen Appliance 03",
+    "brand": "LG",
+    "model": "SSPH-KIT-003",
+    "price": 9999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "25 L countertop capacity",
+      "color": "Graphite",
+      "features": [
+        "child-lock controls",
+        "multiple cooking modes",
+        "overheat protection"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring child-lock controls and multiple cooking modes in a 25 L countertop capacity design.",
+    "releaseDate": "2025-08-07",
+    "productAvailable": true,
+    "stockQuantity": 36
+  },
+  {
+    "name": "Samsung Kitchen Appliance 04",
+    "brand": "Samsung",
+    "model": "SSPH-KIT-004",
+    "price": 12499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "1.5 L jug capacity",
+      "color": "Stainless Steel",
+      "features": [
+        "dishwasher-safe parts",
+        "quiet operation",
+        "one-touch controls"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring dishwasher-safe parts and quiet operation in a 1.5 L jug capacity design.",
+    "releaseDate": "2025-08-24",
+    "productAvailable": true,
+    "stockQuantity": 41
+  },
+  {
+    "name": "Bosch Kitchen Appliance 05",
+    "brand": "Bosch",
+    "model": "SSPH-KIT-005",
+    "price": 14999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "3.5 L cooking capacity",
+      "color": "Red",
+      "features": [
+        "digital presets",
+        "timer with auto shut-off",
+        "easy-clean interior"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring digital presets and timer with auto shut-off in a 3.5 L cooking capacity design.",
+    "releaseDate": "2025-09-10",
+    "productAvailable": true,
+    "stockQuantity": 8
+  },
+  {
+    "name": "Prestige Kitchen Appliance 06",
+    "brand": "Prestige",
+    "model": "SSPH-KIT-006",
+    "price": 17499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "5 L cooking capacity",
+      "color": "Black",
+      "features": [
+        "energy-efficient motor",
+        "variable temperature control",
+        "removable accessories"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring energy-efficient motor and variable temperature control in a 5 L cooking capacity design.",
+    "releaseDate": "2025-09-27",
+    "productAvailable": true,
+    "stockQuantity": 13
+  },
+  {
+    "name": "Havells Kitchen Appliance 07",
+    "brand": "Havells",
+    "model": "SSPH-KIT-007",
+    "price": 19999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "25 L countertop capacity",
+      "color": "White",
+      "features": [
+        "child-lock controls",
+        "multiple cooking modes",
+        "overheat protection"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring child-lock controls and multiple cooking modes in a 25 L countertop capacity design.",
+    "releaseDate": "2025-10-14",
+    "productAvailable": true,
+    "stockQuantity": 18
+  },
+  {
+    "name": "Morphy Richards Kitchen Appliance 08",
+    "brand": "Morphy Richards",
+    "model": "SSPH-KIT-008",
+    "price": 22499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "1.5 L jug capacity",
+      "color": "Graphite",
+      "features": [
+        "dishwasher-safe parts",
+        "quiet operation",
+        "one-touch controls"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring dishwasher-safe parts and quiet operation in a 1.5 L jug capacity design.",
+    "releaseDate": "2025-10-31",
+    "productAvailable": true,
+    "stockQuantity": 23
+  },
+  {
+    "name": "IFB Kitchen Appliance 09",
+    "brand": "IFB",
+    "model": "SSPH-KIT-009",
+    "price": 24999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "3.5 L cooking capacity",
+      "color": "Stainless Steel",
+      "features": [
+        "digital presets",
+        "timer with auto shut-off",
+        "easy-clean interior"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring digital presets and timer with auto shut-off in a 3.5 L cooking capacity design.",
+    "releaseDate": "2025-11-17",
+    "productAvailable": true,
+    "stockQuantity": 28
+  },
+  {
+    "name": "Whirlpool Kitchen Appliance 10",
+    "brand": "Whirlpool",
+    "model": "SSPH-KIT-010",
+    "price": 27499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "5 L cooking capacity",
+      "color": "Red",
+      "features": [
+        "energy-efficient motor",
+        "variable temperature control",
+        "removable accessories"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring energy-efficient motor and variable temperature control in a 5 L cooking capacity design.",
+    "releaseDate": "2025-12-04",
+    "productAvailable": true,
+    "stockQuantity": 33
+  },
+  {
+    "name": "Crompton Kitchen Appliance 11",
+    "brand": "Crompton",
+    "model": "SSPH-KIT-011",
+    "price": 29999,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "25 L countertop capacity",
+      "color": "Black",
+      "features": [
+        "child-lock controls",
+        "multiple cooking modes",
+        "overheat protection"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring child-lock controls and multiple cooking modes in a 25 L countertop capacity design.",
+    "releaseDate": "2025-12-21",
+    "productAvailable": true,
+    "stockQuantity": 38
+  },
+  {
+    "name": "Bajaj Kitchen Appliance 12",
+    "brand": "Bajaj",
+    "model": "SSPH-KIT-012",
+    "price": 32499,
+    "category": "Kitchen Appliances",
+    "specifications": {
+      "size": "1.5 L jug capacity",
+      "color": "White",
+      "features": [
+        "dishwasher-safe parts",
+        "quiet operation",
+        "one-touch controls"
+      ]
+    },
+    "description": "A practical countertop appliance designed to simplify daily food preparation, featuring dishwasher-safe parts and quiet operation in a 1.5 L jug capacity design.",
+    "releaseDate": "2026-01-07",
+    "productAvailable": true,
+    "stockQuantity": 43
+  },
+  {
+    "name": "LG Laundry Appliance 01",
+    "brand": "LG",
+    "model": "SSPH-LAU-001",
+    "price": 21999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "7 kg wash capacity",
+      "color": "White",
+      "features": [
+        "inverter motor",
+        "quick wash cycle",
+        "child safety lock"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring inverter motor and quick wash cycle in a 7 kg wash capacity design.",
+    "releaseDate": "2025-07-27",
+    "productAvailable": true,
+    "stockQuantity": 33
+  },
+  {
+    "name": "Samsung Laundry Appliance 02",
+    "brand": "Samsung",
+    "model": "SSPH-LAU-002",
+    "price": 26999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "8 kg wash capacity",
+      "color": "Graphite",
+      "features": [
+        "steam-assisted cycle",
+        "load-sensing water control",
+        "delay start"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring steam-assisted cycle and load-sensing water control in a 8 kg wash capacity design.",
+    "releaseDate": "2025-08-13",
+    "productAvailable": true,
+    "stockQuantity": 38
+  },
+  {
+    "name": "Whirlpool Laundry Appliance 03",
+    "brand": "Whirlpool",
+    "model": "SSPH-LAU-003",
+    "price": 31999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "9 kg wash capacity",
+      "color": "White",
+      "features": [
+        "multiple fabric programs",
+        "low-noise operation",
+        "digital display"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring multiple fabric programs and low-noise operation in a 9 kg wash capacity design.",
+    "releaseDate": "2025-08-30",
+    "productAvailable": true,
+    "stockQuantity": 43
+  },
+  {
+    "name": "IFB Laundry Appliance 04",
+    "brand": "IFB",
+    "model": "SSPH-LAU-004",
+    "price": 36999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "7 kg wash capacity",
+      "color": "Graphite",
+      "features": [
+        "auto tub clean",
+        "energy-saving mode",
+        "stainless steel drum"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring auto tub clean and energy-saving mode in a 7 kg wash capacity design.",
+    "releaseDate": "2025-09-16",
+    "productAvailable": true,
+    "stockQuantity": 10
+  },
+  {
+    "name": "Bosch Laundry Appliance 05",
+    "brand": "Bosch",
+    "model": "SSPH-LAU-005",
+    "price": 41999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "8 kg wash capacity",
+      "color": "White",
+      "features": [
+        "inverter motor",
+        "quick wash cycle",
+        "child safety lock"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring inverter motor and quick wash cycle in a 8 kg wash capacity design.",
+    "releaseDate": "2025-10-03",
+    "productAvailable": true,
+    "stockQuantity": 15
+  },
+  {
+    "name": "Haier Laundry Appliance 06",
+    "brand": "Haier",
+    "model": "SSPH-LAU-006",
+    "price": 46999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "9 kg wash capacity",
+      "color": "Graphite",
+      "features": [
+        "steam-assisted cycle",
+        "load-sensing water control",
+        "delay start"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring steam-assisted cycle and load-sensing water control in a 9 kg wash capacity design.",
+    "releaseDate": "2025-10-20",
+    "productAvailable": true,
+    "stockQuantity": 20
+  },
+  {
+    "name": "Panasonic Laundry Appliance 07",
+    "brand": "Panasonic",
+    "model": "SSPH-LAU-007",
+    "price": 51999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "7 kg wash capacity",
+      "color": "White",
+      "features": [
+        "multiple fabric programs",
+        "low-noise operation",
+        "digital display"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring multiple fabric programs and low-noise operation in a 7 kg wash capacity design.",
+    "releaseDate": "2025-11-06",
+    "productAvailable": true,
+    "stockQuantity": 25
+  },
+  {
+    "name": "Godrej Laundry Appliance 08",
+    "brand": "Godrej",
+    "model": "SSPH-LAU-008",
+    "price": 56999,
+    "category": "Laundry Appliances",
+    "specifications": {
+      "size": "8 kg wash capacity",
+      "color": "Graphite",
+      "features": [
+        "auto tub clean",
+        "energy-saving mode",
+        "stainless steel drum"
+      ]
+    },
+    "description": "A reliable laundry appliance with flexible wash programs for everyday household loads, featuring auto tub clean and energy-saving mode in a 8 kg wash capacity design.",
+    "releaseDate": "2025-11-23",
+    "productAvailable": true,
+    "stockQuantity": 30
+  },
+  {
+    "name": "Daikin Climate Appliance 01",
+    "brand": "Daikin",
+    "model": "SSPH-CLI-001",
+    "price": 28999,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.0-ton cooling capacity",
+      "color": "White",
+      "features": [
+        "inverter compressor",
+        "programmable timer",
+        "sleep mode"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring inverter compressor and programmable timer in a 1.0-ton cooling capacity design.",
+    "releaseDate": "2025-08-19",
+    "productAvailable": true,
+    "stockQuantity": 40
+  },
+  {
+    "name": "LG Climate Appliance 02",
+    "brand": "LG",
+    "model": "SSPH-CLI-002",
+    "price": 36499,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.5-ton cooling capacity",
+      "color": "Silver",
+      "features": [
+        "multi-stage air filtration",
+        "auto-restart",
+        "low-noise operation"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring multi-stage air filtration and auto-restart in a 1.5-ton cooling capacity design.",
+    "releaseDate": "2025-09-05",
+    "productAvailable": true,
+    "stockQuantity": 45
+  },
+  {
+    "name": "Samsung Climate Appliance 03",
+    "brand": "Samsung",
+    "model": "SSPH-CLI-003",
+    "price": 43999,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "2.0-ton cooling capacity",
+      "color": "Ivory",
+      "features": [
+        "eco operating mode",
+        "remote temperature sensing",
+        "self-clean function"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring eco operating mode and remote temperature sensing in a 2.0-ton cooling capacity design.",
+    "releaseDate": "2025-09-22",
+    "productAvailable": true,
+    "stockQuantity": 12
+  },
+  {
+    "name": "Voltas Climate Appliance 04",
+    "brand": "Voltas",
+    "model": "SSPH-CLI-004",
+    "price": 51499,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.0-ton cooling capacity",
+      "color": "White",
+      "features": [
+        "high-density filter",
+        "dehumidification mode",
+        "wide-angle airflow"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring high-density filter and dehumidification mode in a 1.0-ton cooling capacity design.",
+    "releaseDate": "2025-10-09",
+    "productAvailable": true,
+    "stockQuantity": 17
+  },
+  {
+    "name": "Blue Star Climate Appliance 05",
+    "brand": "Blue Star",
+    "model": "SSPH-CLI-005",
+    "price": 58999,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.5-ton cooling capacity",
+      "color": "Silver",
+      "features": [
+        "inverter compressor",
+        "programmable timer",
+        "sleep mode"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring inverter compressor and programmable timer in a 1.5-ton cooling capacity design.",
+    "releaseDate": "2025-10-26",
+    "productAvailable": true,
+    "stockQuantity": 22
+  },
+  {
+    "name": "Carrier Climate Appliance 06",
+    "brand": "Carrier",
+    "model": "SSPH-CLI-006",
+    "price": 66499,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "2.0-ton cooling capacity",
+      "color": "Ivory",
+      "features": [
+        "multi-stage air filtration",
+        "auto-restart",
+        "low-noise operation"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring multi-stage air filtration and auto-restart in a 2.0-ton cooling capacity design.",
+    "releaseDate": "2025-11-12",
+    "productAvailable": true,
+    "stockQuantity": 27
+  },
+  {
+    "name": "Panasonic Climate Appliance 07",
+    "brand": "Panasonic",
+    "model": "SSPH-CLI-007",
+    "price": 73999,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.0-ton cooling capacity",
+      "color": "White",
+      "features": [
+        "eco operating mode",
+        "remote temperature sensing",
+        "self-clean function"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring eco operating mode and remote temperature sensing in a 1.0-ton cooling capacity design.",
+    "releaseDate": "2025-11-29",
+    "productAvailable": true,
+    "stockQuantity": 32
+  },
+  {
+    "name": "Hitachi Climate Appliance 08",
+    "brand": "Hitachi",
+    "model": "SSPH-CLI-008",
+    "price": 81499,
+    "category": "Climate Appliances",
+    "specifications": {
+      "size": "1.5-ton cooling capacity",
+      "color": "Silver",
+      "features": [
+        "high-density filter",
+        "dehumidification mode",
+        "wide-angle airflow"
+      ]
+    },
+    "description": "A home climate unit with adjustable comfort settings and energy-conscious operation, featuring high-density filter and dehumidification mode in a 1.5-ton cooling capacity design.",
+    "releaseDate": "2025-12-16",
+    "productAvailable": true,
+    "stockQuantity": 37
+  },
+  {
+    "name": "Philips Personal Care Device 01",
+    "brand": "Philips",
+    "model": "SSPH-CARE-001",
+    "price": 1299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Compact 18 cm travel body",
+      "color": "Black",
+      "features": [
+        "three heat settings",
+        "overheat protection",
+        "detachable filter"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring three heat settings and overheat protection in a Compact 18 cm travel body design.",
+    "releaseDate": "2025-09-11",
+    "productAvailable": true,
+    "stockQuantity": 9
+  },
+  {
+    "name": "Braun Personal Care Device 02",
+    "brand": "Braun",
+    "model": "SSPH-CARE-002",
+    "price": 2299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Standard 24 cm body",
+      "color": "Rose Gold",
+      "features": [
+        "cordless operation",
+        "USB-C charging",
+        "travel lock"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring cordless operation and usb-c charging in a Standard 24 cm body design.",
+    "releaseDate": "2025-09-28",
+    "productAvailable": true,
+    "stockQuantity": 14
+  },
+  {
+    "name": "Panasonic Personal Care Device 03",
+    "brand": "Panasonic",
+    "model": "SSPH-CARE-003",
+    "price": 3299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Cordless handheld body",
+      "color": "Violet",
+      "features": [
+        "precision temperature control",
+        "ceramic-coated surface",
+        "auto shut-off"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring precision temperature control and ceramic-coated surface in a Cordless handheld body design.",
+    "releaseDate": "2025-10-15",
+    "productAvailable": true,
+    "stockQuantity": 19
+  },
+  {
+    "name": "Havells Personal Care Device 04",
+    "brand": "Havells",
+    "model": "SSPH-CARE-004",
+    "price": 4299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Compact 18 cm travel body",
+      "color": "White",
+      "features": [
+        "washable attachments",
+        "quiet motor",
+        "ergonomic grip"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring washable attachments and quiet motor in a Compact 18 cm travel body design.",
+    "releaseDate": "2025-11-01",
+    "productAvailable": true,
+    "stockQuantity": 24
+  },
+  {
+    "name": "Dyson Personal Care Device 05",
+    "brand": "Dyson",
+    "model": "SSPH-CARE-005",
+    "price": 5299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Standard 24 cm body",
+      "color": "Blue",
+      "features": [
+        "three heat settings",
+        "overheat protection",
+        "detachable filter"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring three heat settings and overheat protection in a Standard 24 cm body design.",
+    "releaseDate": "2025-11-18",
+    "productAvailable": true,
+    "stockQuantity": 29
+  },
+  {
+    "name": "Remington Personal Care Device 06",
+    "brand": "Remington",
+    "model": "SSPH-CARE-006",
+    "price": 6299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Cordless handheld body",
+      "color": "Black",
+      "features": [
+        "cordless operation",
+        "USB-C charging",
+        "travel lock"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring cordless operation and usb-c charging in a Cordless handheld body design.",
+    "releaseDate": "2025-12-05",
+    "productAvailable": true,
+    "stockQuantity": 34
+  },
+  {
+    "name": "Beurer Personal Care Device 07",
+    "brand": "Beurer",
+    "model": "SSPH-CARE-007",
+    "price": 7299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Compact 18 cm travel body",
+      "color": "Rose Gold",
+      "features": [
+        "precision temperature control",
+        "ceramic-coated surface",
+        "auto shut-off"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring precision temperature control and ceramic-coated surface in a Compact 18 cm travel body design.",
+    "releaseDate": "2025-12-22",
+    "productAvailable": true,
+    "stockQuantity": 39
+  },
+  {
+    "name": "Crompton Personal Care Device 08",
+    "brand": "Crompton",
+    "model": "SSPH-CARE-008",
+    "price": 8299,
+    "category": "Personal Care",
+    "specifications": {
+      "size": "Standard 24 cm body",
+      "color": "Violet",
+      "features": [
+        "washable attachments",
+        "quiet motor",
+        "ergonomic grip"
+      ]
+    },
+    "description": "A convenient electronic care device for everyday grooming and personal routines, featuring washable attachments and quiet motor in a Standard 24 cm body design.",
+    "releaseDate": "2026-01-08",
+    "productAvailable": true,
+    "stockQuantity": 44
+  },
+  {
+    "name": "TP-Link Networking Device 01",
+    "brand": "TP-Link",
+    "model": "SSPH-NET-001",
+    "price": 1999,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Compact 10 cm desktop unit",
+      "color": "White",
+      "features": [
+        "dual-band Wi-Fi 6",
+        "WPA3 security",
+        "app-based setup"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring dual-band wi-fi 6 and wpa3 security in a Compact 10 cm desktop unit design.",
+    "releaseDate": "2025-10-04",
+    "productAvailable": true,
+    "stockQuantity": 16
+  },
+  {
+    "name": "Netgear Networking Device 02",
+    "brand": "Netgear",
+    "model": "SSPH-NET-002",
+    "price": 3399,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Wall-plug form factor",
+      "color": "Matte White",
+      "features": [
+        "mesh-network roaming",
+        "guest network controls",
+        "parental scheduling"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring mesh-network roaming and guest network controls in a Wall-plug form factor design.",
+    "releaseDate": "2025-10-21",
+    "productAvailable": true,
+    "stockQuantity": 21
+  },
+  {
+    "name": "ASUS Networking Device 03",
+    "brand": "ASUS",
+    "model": "SSPH-NET-003",
+    "price": 4799,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Two-node mesh kit",
+      "color": "Black",
+      "features": [
+        "gigabit Ethernet ports",
+        "smart home hub support",
+        "automatic firmware updates"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring gigabit ethernet ports and smart home hub support in a Two-node mesh kit design.",
+    "releaseDate": "2025-11-07",
+    "productAvailable": true,
+    "stockQuantity": 26
+  },
+  {
+    "name": "D-Link Networking Device 04",
+    "brand": "D-Link",
+    "model": "SSPH-NET-004",
+    "price": 6199,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Compact 10 cm desktop unit",
+      "color": "White",
+      "features": [
+        "voice assistant integration",
+        "device access controls",
+        "low-power standby"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring voice assistant integration and device access controls in a Compact 10 cm desktop unit design.",
+    "releaseDate": "2025-11-24",
+    "productAvailable": true,
+    "stockQuantity": 31
+  },
+  {
+    "name": "Eero Networking Device 05",
+    "brand": "Eero",
+    "model": "SSPH-NET-005",
+    "price": 7599,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Wall-plug form factor",
+      "color": "Matte White",
+      "features": [
+        "dual-band Wi-Fi 6",
+        "WPA3 security",
+        "app-based setup"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring dual-band wi-fi 6 and wpa3 security in a Wall-plug form factor design.",
+    "releaseDate": "2025-12-11",
+    "productAvailable": true,
+    "stockQuantity": 36
+  },
+  {
+    "name": "Google Networking Device 06",
+    "brand": "Google",
+    "model": "SSPH-NET-006",
+    "price": 8999,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Two-node mesh kit",
+      "color": "Black",
+      "features": [
+        "mesh-network roaming",
+        "guest network controls",
+        "parental scheduling"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring mesh-network roaming and guest network controls in a Two-node mesh kit design.",
+    "releaseDate": "2025-12-28",
+    "productAvailable": true,
+    "stockQuantity": 41
+  },
+  {
+    "name": "Ubiquiti Networking Device 07",
+    "brand": "Ubiquiti",
+    "model": "SSPH-NET-007",
+    "price": 10399,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Compact 10 cm desktop unit",
+      "color": "White",
+      "features": [
+        "gigabit Ethernet ports",
+        "smart home hub support",
+        "automatic firmware updates"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring gigabit ethernet ports and smart home hub support in a Compact 10 cm desktop unit design.",
+    "releaseDate": "2026-01-14",
+    "productAvailable": true,
+    "stockQuantity": 8
+  },
+  {
+    "name": "Tenda Networking Device 08",
+    "brand": "Tenda",
+    "model": "SSPH-NET-008",
+    "price": 11799,
+    "category": "Networking & Smart Home",
+    "specifications": {
+      "size": "Wall-plug form factor",
+      "color": "Matte White",
+      "features": [
+        "voice assistant integration",
+        "device access controls",
+        "low-power standby"
+      ]
+    },
+    "description": "A connected-home networking product for stable wireless coverage and easier device management, featuring voice assistant integration and device access controls in a Wall-plug form factor design.",
+    "releaseDate": "2026-01-31",
+    "productAvailable": true,
+    "stockQuantity": 13
+  }
+]

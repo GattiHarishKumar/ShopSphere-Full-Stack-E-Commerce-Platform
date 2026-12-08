@@ -4,9 +4,13 @@ import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import org.hibernate.annotations.JdbcTypeCode;
+import org.hibernate.type.SqlTypes;
 
 import java.math.BigDecimal;
 import java.util.Date;
+import java.util.Map;
 
 @Entity
 @Data
@@ -18,10 +22,15 @@ public class Product {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
     private String name;
+    private String model;
     private String description;
     private String brand;
     private BigDecimal price;
     private  String category;
+
+    @JdbcTypeCode(SqlTypes.JSON)
+    @Column(columnDefinition = "json")
+    private Map<String, Object> specifications;
 
     private Date releaseDate;
     private boolean productAvailable;
@@ -30,6 +39,7 @@ public class Product {
     private String imageName;
     private String imageType;
     @Lob
+    @JsonIgnore
     private byte[] imageDate;
 
     public int getId() {
@@ -46,6 +56,14 @@ public class Product {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public String getModel() {
+        return model;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
     }
 
     public String getDescription() {
@@ -78,6 +96,14 @@ public class Product {
 
     public void setCategory(String category) {
         this.category = category;
+    }
+
+    public Map<String, Object> getSpecifications() {
+        return specifications;
+    }
+
+    public void setSpecifications(Map<String, Object> specifications) {
+        this.specifications = specifications;
     }
 
     public Date getReleaseDate() {

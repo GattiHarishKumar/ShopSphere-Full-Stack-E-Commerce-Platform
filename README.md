@@ -1,135 +1,98 @@
+# ShopSphere
 
+ShopSphere is a full-stack e-commerce demo for exploring a modern online store. Customers can browse products, manage a cart, place demo orders, and review their account. Administrators use a separate workspace to manage products, categories, customers, orders, and inventory.
 
-# 🛍️ Full Stack E-commerce Web Application
+The application is built with React and Spring Boot. Its backend enforces customer and administrator permissions, so access rules are not limited to what the interface displays.
 
-A full-stack **E-commerce application** using **Spring Boot** (Java) for the backend and **ReactJS with Vite** for the frontend. This application demonstrates the integration of RESTful APIs with a modern frontend stack, ideal for learning and demonstration purposes.
+## What you can do
 
----
+- **Shop as a customer:** search the catalog, browse categories, manage cart items, check out, review orders, and update profile and delivery addresses.
+- **Manage the store as an administrator:** view dashboard figures, add and edit products, manage categories and stock, review customers, and update order statuses.
+- **See shared updates:** product, order, and inventory changes are stored by the backend and reflected in both portals.
 
-## 📁 Project Structure
+## Project layout
 
-```
-SpringBoot-Reactjs-Ecommerce-main/
-├── Ecommerce-Backend/       # Spring Boot REST API backend
-├── Ecommerce-Frontend/      # React + Vite frontend application
-```
-
----
-
-## 🧩 Backend - Spring Boot
-
-### 🔧 Technologies Used
-
-* Java 17+
-* Spring Boot
-* Spring Data JPA
-* MySQL (can be adapted)
-* Maven
-
-### 📂 Backend Directory Structure
-
-```
-Ecommerce-Backend/
-├── controller/      # REST endpoints
-├── model/           # JPA entity classes
-├── repo/            # Spring Data JPA interfaces
-├── service/         # Business logic
-├── resources/
-│   ├── application.properties
-│   └── data1.sql
-└── pom.xml          # Maven build config
+```text
+Ecommerce-Backend/   Spring Boot API, database models, and tests
+Ecommerce-Frontend/  React storefront and admin workspace
+README.md            Project guide
 ```
 
-### ⚙️ Setup Instructions
+## Requirements
 
-1. **Database Setup:**
+- Java Development Kit (JDK) 21 or newer
+- Maven 3.8 or newer
+- Node.js 18 or newer and npm
 
-   * Create a MySQL database, e.g., `ecomdb`.
-   * Update `application.properties`:
+## Install and run locally
 
-     ```properties
-     spring.datasource.url=jdbc:mysql://localhost:3306/ecomdb
-     spring.datasource.username=root
-     spring.datasource.password=yourpassword
-     spring.jpa.hibernate.ddl-auto=update
-     ```
+Start the backend first. In a terminal, from the project root:
 
-2. **Run the App:**
-
-   ```bash
-   cd Ecommerce-Backend
-   mvn spring-boot:run
-   ```
-
-3. **Data Initialization:**
-
-   On first run, `data1.sql` inserts seed product data into your DB.
-
-### 📡 REST API Endpoints
-
-| Method | Endpoint         | Description        |
-| ------ | ---------------- | ------------------ |
-| GET    | `/products`      | Fetch all products |
-| GET    | `/products/{id}` | Get product by ID  |
-| POST   | `/products`      | Add new product    |
-| PUT    | `/products/{id}` | Update product     |
-| DELETE | `/products/{id}` | Delete product     |
-
----
-
-## 💻 Frontend - React + Vite
-
-### 🔧 Technologies Used
-
-* ReactJS
-* Vite (bundler)
-* Axios (API calls)
-* Bootstrap (UI)
-* JavaScript (ES6+)
-
-### 📂 Frontend Directory Structure
-
-```
-Ecommerce-Frontend/
-├── public/
-├── src/
-│   ├── components/      # Reusable components
-│   ├── pages/           # Page-level components
-│   ├── App.jsx          # App layout
-│   └── main.jsx         # Entry point
-├── package.json
-└── vite.config.js
+```bash
+cd Ecommerce-Backend
+mvn spring-boot:run
 ```
 
-### ▶️ Getting Started
+Maven must be installed; this repository does not include a working Maven wrapper. The API starts at `http://localhost:8080`, and the sample product catalog is loaded automatically.
 
-1. **Install dependencies:**
+In a second terminal, start the frontend:
 
-   ```bash
-   cd Ecommerce-Frontend
-   npm install
-   ```
+```bash
+cd Ecommerce-Frontend
+npm install
+npm run dev
+```
 
-2. **Run the app:**
+Open `http://localhost:5173`. The frontend connects to the API on port 8080 by default. To use a different API address, set `VITE_API_BASE_URL` when starting Vite:
 
-   ```bash
-   npm run dev
-   ```
+```bash
+VITE_API_BASE_URL=https://your-api.example/api npm run dev
+```
 
-   This will launch the frontend at `http://localhost:5173`.
+## Sign in and try the portals
 
-3. **Connect to Backend:**
+- Visit `/register` to create a customer account, then use `/login` to sign in.
+- Browse the storefront at `/`; customer orders and profile tools are available after signing in.
+- The administrator workspace is at `/admin`. Public registration always creates a customer account.
+- To bootstrap an administrator, set both variables before starting the backend. Use your own email and a unique password of at least 12 characters:
 
-   Update the backend URL in API service files (usually inside `src/` or `src/services/`) if needed:
+  ```bash
+  export SHOPSPHERE_ADMIN_EMAIL=admin@example.test
+  export SHOPSPHERE_ADMIN_PASSWORD='choose-a-unique-secret-of-12-or-more-characters'
+  mvn spring-boot:run
+  ```
 
-   ```js
-   axios.get('http://localhost:8080/products')
-   ```
+  The backend creates this administrator account at startup if it does not already exist. There is no default admin password.
 
-### 🧩 Features
+Checkout creates a demo order and updates inventory, but does not process payments or arrange delivery. The included H2 database is in memory, so customer accounts, orders, and changes are cleared when the backend stops. Use a durable database and review deployment security before using the application with real customers.
 
-* Product List (from Spring Boot backend)
-* Dynamic rendering using React components
-* Fully responsive UI
-* Easy integration with further features (cart, checkout, login)
+## Test and build
 
+Run backend tests from the project root:
+
+```bash
+mvn -f Ecommerce-Backend/pom.xml test
+```
+
+Run frontend checks from its directory:
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+## Contributing
+
+Contributions and suggestions are welcome. To propose a change:
+
+1. Fork the repository and create a branch for your work.
+2. Keep changes focused and follow the existing patterns.
+3. Run the relevant backend tests or frontend test, lint, and build commands.
+4. Open a pull request describing the change, how you tested it, and any user-facing updates.
+
+For larger changes, open an issue first to discuss the approach. Please do not include passwords, API keys, or other secrets in commits or pull requests.
+
+## License
+
+This repository currently has no `LICENSE` file. No open-source reuse or redistribution terms are specified; contact the project owner before reusing or distributing the code.
